@@ -1,0 +1,26 @@
+TASK 2 - NETFLIX CONTENT TYPE ANALYSIS DASHBOARD
+================================================
+Source: Task 1 cleaned Netflix dataset
+Total titles: 8,786
+Movies: 6,123 (69.69%)
+TV Shows: 2,663 (30.31%)
+Movie / TV Show ratio: 2.30 : 1
+
+KEY FINDINGS
+1. Movies are the majority content type, representing 69.69% of all records.
+2. TV shows account for 30.31% of records.
+3. The dataset has 3,460 more movie titles than TV shows.
+4. Movie titles outnumber TV shows by approximately 2.30 times.
+
+LIMITATION
+These results describe the provided CSV only, not Netflix's real-time catalogue.
+The data describe content type counts, not viewing popularity or audience demand.
+
+OUTPUTS
+- output/content_type_counts.csv
+- output/content_type_summary.txt
+- charts/movies_vs_tvshows_bar.png
+- charts/content_type_donut.png
+- charts/netflix_content_type_dashboard.png
+
+Task 2 completed successfully.

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590">
+<rect width="1000" height="590" fill="#F5F8FC"/><rect x="25" y="23" width="950" height="94" rx="19" fill="#152542"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="59" y="66" fill="#fff" font-size="29" font-weight="700">NETFLIX CONTENT ANALYSIS</text>
+<text x="60" y="91" fill="#C6D9F2" font-size="15">Task 2 | Movies vs TV Shows</text>
+<g fill="#fff" stroke="#DDE6F1" stroke-width="1.5"><rect x="30" y="135" width="302" height="101" rx="14"/><rect x="350" y="135" width="302" height="101" rx="14"/><rect x="670" y="135" width="300" height="101" rx="14"/><rect x="30" y="254" width="565" height="246" rx="14"/><rect x="613" y="254" width="356" height="246" rx="14"/></g>
+<text x="52" y="168" font-size="14" fill="#66768B" font-weight="700">TOTAL TITLES</text><text x="52" y="210" font-size="36" fill="#152542" font-weight="700">8,786</text>
+<text x="371" y="168" font-size="14" fill="#66768B" font-weight="700">MOVIES</text><text x="371" y="210" font-size="36" fill="#3478C0" font-weight="700">6,123</text>
+<text x="692" y="168" font-size="14" fill="#66768B" font-weight="700">TV SHOWS</text><text x="692" y="210" font-size="36" fill="#16A5A3" font-weight="700">2,663</text>
+<text x="51" y="291" font-size="20" font-weight="700" fill="#152542">Titles by Content Type</text>
+<text x="626" y="291" font-size="20" font-weight="700" fill="#152542">Proportion of Titles</text>
+<text x="54" y="368" font-size="17" fill="#23344F">Movies</text><text x="54" y="439" font-size="17" fill="#23344F">TV Shows</text>
+<rect x="152" y="337" width="370" height="43" rx="3" fill="#3478C0"/><rect x="152" y="407" width="161" height="43" rx="3" fill="#16A5A3"/>
+<text x="530" y="366" font-size="19" font-weight="700" fill="#23344F">6,123</text><text x="321" y="436" font-size="19" font-weight="700" fill="#23344F">2,663</text>
+<circle cx="787" cy="385" r="75" fill="none" stroke="#16A5A3" stroke-width="34"/><circle cx="787" cy="385" r="75" fill="none" stroke="#3478C0" stroke-width="34" stroke-dasharray="328.41 471.24" transform="rotate(-90 787 385)"/>
+<text x="787" y="393" font-size="24" font-weight="700" text-anchor="middle" fill="#152542">100%</text>
+<text x="662" y="486" fill="#3478C0" font-size="17" font-weight="700">Movies 69.69%</text>
+<text x="813" y="486" fill="#16A5A3" font-size="17" font-weight="700">TV Shows 30.31%</text>
+<rect x="31" y="519" width="938" height="52" rx="12" fill="#E9F2FC"/><text x="52" y="540" fill="#152542" font-size="13" font-weight="700">KEY FINDING</text>
+<text x="52" y="558" fill="#23344F" font-size="15">Movies account for 69.69% of titles, or about 2.30x as many as TV shows.</text>
+</g></svg>
