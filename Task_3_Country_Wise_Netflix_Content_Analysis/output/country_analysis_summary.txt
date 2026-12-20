@@ -1,0 +1,25 @@
+TASK 3 - COUNTRY-WISE NETFLIX CONTENT ANALYSIS
+==============================================
+Total titles: 8,786
+Titles with known country: 8,499
+Titles with unknown country: 287
+Distinct known countries: 85
+Top country: United States (3,240 titles, 38.12% of known titles)
+
+TOP 10 COUNTRIES
+ 1  United States          3,240
+ 2  India                  1,056
+ 3  United Kingdom         638
+ 4  Pakistan               420
+ 5  Canada                 271
+ 6  Japan                  259
+ 7  South Korea            214
+ 8  France                 213
+ 9  Spain                  182
+10  Mexico                 138
+
+INTERPRETATION
+- Unknown country records are excluded from country rankings.
+- A title listed for multiple countries is counted once in each country.
+- Country labels do not prove streaming availability or production location.
+- This dataset is not Netflix's current catalogue.
