@@ -7,7 +7,7 @@ Data Analysis Using Python internship tasks for **Auspify Technologies**.
 | Task | Project | Status |
 | --- | --- | --- |
 | 1 | Netflix Data Cleaning & Preparation | Completed |
-| 2 | Content Type Analysis Dashboard | Planned |
+| 2 | Content Type Analysis Dashboard | Completed |
 | 3 | Country-Wise Netflix Content Analysis | Planned |
 | 4 | Trend Analysis by Release Year | Planned |
 
@@ -37,9 +37,23 @@ The input dataset is in `input/netflix_original.csv`. The script writes `output/
 
 **Note:** The statistics describe the provided internship dataset, not Netflix's current catalogue.
 
+## Task 2: Netflix Content Type Analysis Dashboard
+
+**[Open Task 2](./Task_2_Content_Type_Analysis_Dashboard)**
+
+The cleaned Netflix dataset contains **8,786** titles: **6,123 Movies (69.69%)** and **2,663 TV Shows (30.31%)**. Task 2 includes a reproducible Pandas analysis, Seaborn/Matplotlib plots, a dashboard preview, numeric results, and a written report.
+
+### Running Task 2
+
+```bash
+cd Task_2_Content_Type_Analysis_Dashboard
+python -m pip install -r requirements.txt
+python task2_content_type_analysis.py
+```
+
 ## Tools
 
-Python, Pandas, CSV.
+Python, Pandas, Matplotlib, Seaborn, CSV.
 
 ## Author
 
