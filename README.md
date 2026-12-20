@@ -8,7 +8,7 @@ Data Analysis Using Python internship tasks for **Auspify Technologies**.
 | --- | --- | --- |
 | 1 | Netflix Data Cleaning & Preparation | Completed |
 | 2 | Content Type Analysis Dashboard | Completed |
-| 3 | Country-Wise Netflix Content Analysis | Planned |
+| 3 | Country-Wise Netflix Content Analysis | Completed |
 | 4 | Trend Analysis by Release Year | Planned |
 
 ## Task 1: Netflix Data Cleaning & Preparation
@@ -49,6 +49,20 @@ The cleaned Netflix dataset contains **8,786** titles: **6,123 Movies (69.69%)**
 cd Task_2_Content_Type_Analysis_Dashboard
 python -m pip install -r requirements.txt
 python task2_content_type_analysis.py
+```
+
+## Task 3: Country-Wise Netflix Content Analysis
+
+**[Open Task 3](./Task_3_Country_Wise_Netflix_Content_Analysis)**
+
+Analyzes country labels from the same Task 1 cleaned dataset. Among **8,786** total titles, **8,499** have a known country and **85** country labels appear. The leading labels are United States (3,240), India (1,056), and United Kingdom (638). Task 3 includes a Python analysis, downloadable data rankings, content-type comparisons, dashboard preview, and a Markdown report.
+
+### Running Task 3
+
+```bash
+cd Task_3_Country_Wise_Netflix_Content_Analysis
+python -m pip install -r requirements.txt
+python task3_country_wise_analysis.py
 ```
 
 ## Tools
