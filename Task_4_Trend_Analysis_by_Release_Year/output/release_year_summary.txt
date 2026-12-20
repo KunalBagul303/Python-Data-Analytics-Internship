@@ -1,0 +1,23 @@
+TASK 4 - TREND ANALYSIS BY RELEASE YEAR
+======================================
+Input dataset: Task 1 cleaned Netflix CSV
+Total titles: 8,786
+Original release-year range: 1925-2021
+Year with highest count: 2018 (1,144 titles)
+
+RECENT RELEASE YEAR COUNTS
+2015:   555 titles | YoY: +58.12%
+2016:   901 titles | YoY: +62.34%
+2017: 1,030 titles | YoY: +14.32%
+2018: 1,144 titles | YoY: +11.07%
+2019: 1,029 titles | YoY: -10.05%
+2020:   953 titles | YoY: -7.39%
+2021:   592 titles | YoY: -37.88%
+
+KEY INTERPRETATION
+- The supplied dataset has the most titles originally released in 2018.
+- Year-on-year figures compare title counts by original release year.
+- Release year does not show when a title was added to Netflix.
+- The dataset ends at 2021, which may be incomplete and must not be treated
+  as evidence that global content production fell.
+- This is a snapshot of the provided CSV, not Netflix's live catalogue.
