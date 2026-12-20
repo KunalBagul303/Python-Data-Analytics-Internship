@@ -9,7 +9,7 @@ Data Analysis Using Python internship tasks for **Auspify Technologies**.
 | 1 | Netflix Data Cleaning & Preparation | Completed |
 | 2 | Content Type Analysis Dashboard | Completed |
 | 3 | Country-Wise Netflix Content Analysis | Completed |
-| 4 | Trend Analysis by Release Year | Planned |
+| 4 | Trend Analysis by Release Year | Completed |
 
 ## Task 1: Netflix Data Cleaning & Preparation
 
@@ -64,6 +64,22 @@ cd Task_3_Country_Wise_Netflix_Content_Analysis
 python -m pip install -r requirements.txt
 python task3_country_wise_analysis.py
 ```
+
+## Task 4: Trend Analysis by Release Year
+
+**[Open Task 4](./Task_4_Trend_Analysis_by_Release_Year)**
+
+Python analysis of titles by original release year, including annual Movie/TV Show counts, year-on-year changes, charts, and a written report. Among 8,786 titles in the supplied dataset, the peak release year is **2018**, with **1,144** titles.
+
+### Running Task 4
+
+```bash
+cd Task_4_Trend_Analysis_by_Release_Year
+python -m pip install -r requirements.txt
+python task4_release_year_trends.py
+```
+
+**All four internship tasks are complete.**
 
 ## Tools
 
