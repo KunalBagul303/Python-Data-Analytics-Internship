@@ -1,0 +1,39 @@
+TASK 1 - NETFLIX DATA CLEANING & PREPARATION
+==================================================
+Source dataset: Netflix titles (provided CSV)
+Rows before cleaning: 8,790
+Columns: 10
+Actual empty/null cells before cleaning: 0
+'Not Given'/missing director entries before cleaning: 2,588
+'Not Given'/missing country entries before cleaning: 287
+Exact duplicate rows (including show_id): 0
+Duplicate content entries (excluding show_id): 4
+Whitespace-formatted cells corrected: 9
+Rows after cleaning: 8,786
+Rows removed as duplicate content: 4
+Remaining empty/null cells: 0
+Directors recorded as Unknown: 2,587
+Countries recorded as Unknown: 287
+Movies: 6,123
+TV Shows: 2,663
+Date format: YYYY-MM-DD
+
+Cleaning choices:
+- Missing director/country labels are changed from 'Not Given' to 'Unknown'.
+- Unknown entries are NOT guessed or replaced with invented values.
+- Text whitespace and category formatting are standardized.
+- Duplicate titles are removed ONLY when all other content fields match.
+- Unique show_id values of retained records are preserved.
+- The input dataset is kept separately and is never overwritten.
+
+Cleaned data: output/netflix_cleaned.csv
+
+CLEANED DATASET - FIRST 5 ROWS
+show_id    type                            title        director       country date_added  release_year rating duration                                                     listed_in
+     s1   Movie             Dick Johnson Is Dead Kirsten Johnson United States 2021-09-25          2020  PG-13   90 min                                                 Documentaries
+     s3 TV Show                        Ganglands Julien Leclercq        France 2021-09-24          2021  TV-MA 1 Season Crime TV Shows, International TV Shows, TV Action & Adventure
+     s6 TV Show                    Midnight Mass   Mike Flanagan United States 2021-09-24          2021  TV-MA 1 Season                            TV Dramas, TV Horror, TV Mysteries
+    s14   Movie Confessions of an Invisible Girl   Bruno Garotti        Brazil 2021-09-22          2021  TV-PG   91 min                            Children & Family Movies, Comedies
+     s8   Movie                          Sankofa    Haile Gerima United States 2021-09-24          1993  TV-MA  125 min              Dramas, Independent Movies, International Movies
+
+Task 1 completed successfully.
